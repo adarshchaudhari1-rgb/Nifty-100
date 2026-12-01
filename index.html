@@ -316,14 +316,16 @@ function render(log, wl, run) {
   const byDay = {};
   closed.forEach((t) => {
     const d = dateOf(t.exit_time); const o = byDay[d] || (byDay[d] = { n: 0, w: 0, p: 0 });
-    o.n++; if (t.pnl_rupees > 0) o.w++; o.p += t.pnl_rupees;
+    o.n++; if (t.pnl_rupees > 0) o.w++; o.p += t.pnl_rupees; if (t.backfilled) o.b = true;
   });
   const days = Object.keys(byDay).sort().reverse().slice(0, 30);
   $("days").innerHTML = days.length
     ? table([["Date"], ["Trades", "r"], ["Won", "r"], ["Win rate", "r"], ["Profit", "r"]],
         days.map((d) => { const o = byDay[d];
-          return `<tr><td class="num">${d}</td><td class="r num">${o.n}</td><td class="r num">${o.w}</td><td class="r num">${Math.round((o.w / o.n) * 100)}%</td><td class="r num ${cls(o.p)}">${sgn(o.p, 2)}</td></tr>`; }))
+          return `<tr><td class="num">${d}${o.b ? ' <span class="chip stage" title="Agent did not run this day; trades added later from the same rules">added later</span>' : ""}</td><td class="r num">${o.n}</td><td class="r num">${o.w}</td><td class="r num">${Math.round((o.w / o.n) * 100)}%</td><td class="r num ${cls(o.p)}">${sgn(o.p, 2)}</td></tr>`; }))
     : `<div class="empty">No history yet.</div>`;
+  if (days.some((d) => byDay[d].b)) $("days").insertAdjacentHTML("beforeend",
+    `<div class="muted" style="font-size:12px;margin-top:8px">"Added later" = the agent did not run that day (timer token had expired); those trades were replayed afterwards with the same rules and sizing.</div>`);
 
   $("foot").textContent = "Updated " + new Date().toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit", second: "2-digit", timeZone: "Asia/Kolkata" }) +
     " IST · refreshes every 4 minutes · the agent saves new trades about every 5 minutes. Profit figures exclude brokerage, taxes and slippage.";
