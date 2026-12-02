@@ -1,5 +1,21 @@
 {
-  "open": {},
+  "open": {
+    "BPCL.NS": {
+      "symbol": "BPCL.NS",
+      "direction": "SHORT",
+      "pattern": "Pullback Breakout",
+      "entry": 292.65,
+      "initial_sl": 294.24705,
+      "sl": 294.24705,
+      "target": 289.45589999999993,
+      "risk": 1.5970500000000243,
+      "qty": 740,
+      "position_value": 216561.0,
+      "trail_stage": "none",
+      "entry_time": "2026-12-02 11:25:00+05:30",
+      "last_checked": "2026-12-02 11:20:00+05:30"
+    }
+  },
   "closed": [
     {
       "symbol": "BANKBARODA.NS",
