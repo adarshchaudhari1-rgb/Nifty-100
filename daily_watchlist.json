@@ -1,13 +1,55 @@
 {
-  "date": "2026-12-01",
-  "selected_at": "2026-12-01 10:00:21",
+  "date": "2026-12-02",
+  "selected_at": "2026-12-02 10:00:20",
   "universe_source": "official NSE list (100 stocks)",
   "data_source": "Upstox",
-  "instrument_keys": {},
+  "instrument_keys": {
+    "BPCL.NS": "NSE_EQ|INE029A01011",
+    "TCS.NS": "NSE_EQ|INE467B01029",
+    "ASIANPAINT.NS": "NSE_EQ|INE021A01026",
+    "TITAN.NS": "NSE_EQ|INE280A01028",
+    "GODREJCP.NS": "NSE_EQ|INE102D01028"
+  },
   "stocks_with_data": 100,
-  "green": 53,
-  "red": 47,
-  "green_pct": 53.0,
-  "nature": "NEUTRAL",
-  "stocks": []
+  "green": 23,
+  "red": 77,
+  "green_pct": 23.0,
+  "nature": "BEARISH",
+  "stocks": [
+    {
+      "symbol": "BPCL.NS",
+      "side": "SHORT",
+      "pct_change": -2.74,
+      "price": 294.3,
+      "prev_close": 302.6
+    },
+    {
+      "symbol": "TCS.NS",
+      "side": "SHORT",
+      "pct_change": -2.58,
+      "price": 2557.5,
+      "prev_close": 2625.1
+    },
+    {
+      "symbol": "ASIANPAINT.NS",
+      "side": "SHORT",
+      "pct_change": -2.32,
+      "price": 2526.5,
+      "prev_close": 2586.4
+    },
+    {
+      "symbol": "TITAN.NS",
+      "side": "SHORT",
+      "pct_change": -2.14,
+      "price": 4609.0,
+      "prev_close": 4710.0
+    },
+    {
+      "symbol": "GODREJCP.NS",
+      "side": "SHORT",
+      "pct_change": -2.08,
+      "price": 915.0,
+      "prev_close": 934.4
+    }
+  ]
 }
