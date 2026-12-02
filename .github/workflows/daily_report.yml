@@ -1,8 +1,7 @@
 name: Daily Report
 
+# The Trading Agent run posts the daily report itself. This is only for a manual repost.
 on:
-  schedule:
-    - cron: "5 10 * * 1-5"   # 3:35 PM IST
   workflow_dispatch:
 
 permissions:

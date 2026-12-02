@@ -1,0 +1,41 @@
+name: Replay Day
+
+# Manual: replays today's checks from a given time (IST) after a run was cut off.
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "Replay from (IST, HH:MM)"
+        default: "11:30"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trading-agent
+  cancel-in-progress: false
+
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Replay
+        env:
+          UPSTOX_ANALYTICS_TOKEN: ${{ secrets.UPSTOX_ANALYTICS_TOKEN }}
+        run: python replay_day.py "${{ github.event.inputs.start }}"
+      - name: Save
+        run: |
+          git config user.name "trading-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add trade_log.json daily_watchlist.json
+          git diff --cached --quiet || (git commit -q -m "replay day" && git push -q origin HEAD:main)
