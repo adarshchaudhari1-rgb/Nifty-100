@@ -1,21 +1,5 @@
 {
-  "open": {
-    "BPCL.NS": {
-      "symbol": "BPCL.NS",
-      "direction": "SHORT",
-      "pattern": "Pullback Breakout",
-      "entry": 292.65,
-      "initial_sl": 294.24705,
-      "sl": 294.24705,
-      "target": 289.45589999999993,
-      "risk": 1.5970500000000243,
-      "qty": 740,
-      "position_value": 216561.0,
-      "trail_stage": "none",
-      "entry_time": "2026-12-02 11:25:00+05:30",
-      "last_checked": "2026-12-02 11:25:00+05:30"
-    }
-  },
+  "open": {},
   "closed": [
     {
       "symbol": "BANKBARODA.NS",
@@ -897,9 +881,32 @@
       "pnl_pct": -0.78,
       "pnl_rupees": -1025.44,
       "capital_after": 57130.2
+    },
+    {
+      "symbol": "BPCL.NS",
+      "direction": "SHORT",
+      "pattern": "Pullback Breakout",
+      "entry": 292.65,
+      "initial_sl": 294.24705,
+      "sl": 292.65,
+      "target": 289.45589999999993,
+      "risk": 1.5970500000000243,
+      "qty": 740,
+      "position_value": 216561.0,
+      "trail_stage": "breakeven",
+      "entry_time": "2026-12-02 11:25:00+05:30",
+      "last_checked": "2026-12-02 15:10:00+05:30",
+      "exit_price": 290.8,
+      "exit_time": "2026-12-02 15:10:00+05:30",
+      "outcome": "EOD",
+      "pnl_pct": 0.63,
+      "pnl_rupees": 1369.0,
+      "capital_after": 60499.2,
+      "backfilled": true,
+      "note": "Replayed after the live run was cut off (from 11:30 IST)"
     }
   ],
-  "capital": 59130.2,
+  "capital": 60499.2,
   "deposits_total": 4000,
   "last_deposit_month": "2026-12"
 }
