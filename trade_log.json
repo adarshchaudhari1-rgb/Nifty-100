@@ -1,5 +1,21 @@
 {
-  "open": {},
+  "open": {
+    "UNIONBANK.NS": {
+      "symbol": "UNIONBANK.NS",
+      "direction": "SHORT",
+      "pattern": "Pullback Breakout",
+      "entry": 207.27,
+      "initial_sl": 208.51420499999998,
+      "sl": 208.51420499999998,
+      "target": 204.78159000000008,
+      "risk": 1.2442049999999654,
+      "qty": 972,
+      "position_value": 201466.44,
+      "trail_stage": "none",
+      "entry_time": "2026-12-03 12:35:00+05:30",
+      "last_checked": "2026-12-03 12:30:00+05:30"
+    }
+  },
   "closed": [
     {
       "symbol": "BANKBARODA.NS",
