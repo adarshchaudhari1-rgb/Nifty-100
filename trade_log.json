@@ -1,21 +1,5 @@
 {
-  "open": {
-    "UNIONBANK.NS": {
-      "symbol": "UNIONBANK.NS",
-      "direction": "SHORT",
-      "pattern": "Pullback Breakout",
-      "entry": 207.27,
-      "initial_sl": 208.51420499999998,
-      "sl": 208.51420499999998,
-      "target": 204.78159000000008,
-      "risk": 1.2442049999999654,
-      "qty": 972,
-      "position_value": 201466.44,
-      "trail_stage": "none",
-      "entry_time": "2026-12-03 12:35:00+05:30",
-      "last_checked": "2026-12-03 12:55:00+05:30"
-    }
-  },
+  "open": {},
   "closed": [
     {
       "symbol": "BANKBARODA.NS",
@@ -920,9 +904,30 @@
       "capital_after": 60499.2,
       "backfilled": true,
       "note": "Replayed after the live run was cut off (from 11:30 IST)"
+    },
+    {
+      "symbol": "UNIONBANK.NS",
+      "direction": "SHORT",
+      "pattern": "Pullback Breakout",
+      "entry": 207.27,
+      "initial_sl": 208.51420499999998,
+      "sl": 208.51420499999998,
+      "target": 204.78159000000008,
+      "risk": 1.2442049999999654,
+      "qty": 972,
+      "position_value": 201466.44,
+      "trail_stage": "none",
+      "entry_time": "2026-12-03 12:35:00+05:30",
+      "last_checked": "2026-12-03 12:55:00+05:30",
+      "exit_price": 208.51,
+      "exit_time": "2026-12-03 13:00:00+05:30",
+      "outcome": "SL",
+      "pnl_pct": -0.6,
+      "pnl_rupees": -1209.37,
+      "capital_after": 59289.83
     }
   ],
-  "capital": 60499.2,
+  "capital": 59289.83,
   "deposits_total": 4000,
   "last_deposit_month": "2026-12"
 }
