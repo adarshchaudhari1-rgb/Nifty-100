@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-03",
-  "selected_at": "2026-12-03 10:00:21",
+  "date": "2026-12-04",
+  "selected_at": "2026-12-04 10:00:21",
   "universe_source": "official NSE list (100 stocks)",
   "data_source": "Upstox",
   "instrument_keys": {
-    "GODREJCP.NS": "NSE_EQ|INE102D01028",
-    "PNB.NS": "NSE_EQ|INE160A01022",
-    "ULTRACEMCO.NS": "NSE_EQ|INE481G01011",
-    "UNIONBANK.NS": "NSE_EQ|INE692A01016",
-    "ADANIPOWER.NS": "NSE_EQ|INE814H01029"
+    "JINDALSTEL.NS": "NSE_EQ|INE749A01030",
+    "DLF.NS": "NSE_EQ|INE271C01023",
+    "POWERINDIA.NS": "NSE_EQ|INE07Y701011",
+    "ENRIN.NS": "NSE_EQ|INE1NPP01017",
+    "CGPOWER.NS": "NSE_EQ|INE067A01029"
   },
   "stocks_with_data": 100,
-  "green": 42,
-  "red": 58,
-  "green_pct": 42.0,
+  "green": 37,
+  "red": 63,
+  "green_pct": 37.0,
   "nature": "BEARISH",
   "stocks": [
     {
-      "symbol": "GODREJCP.NS",
+      "symbol": "JINDALSTEL.NS",
       "side": "SHORT",
-      "pct_change": -2.03,
-      "price": 915.0,
-      "prev_close": 934.0
+      "pct_change": -2.43,
+      "price": 1096.7,
+      "prev_close": 1124.0
     },
     {
-      "symbol": "PNB.NS",
+      "symbol": "DLF.NS",
       "side": "SHORT",
-      "pct_change": -1.89,
-      "price": 147.0,
-      "prev_close": 149.83
+      "pct_change": -2.36,
+      "price": 782.15,
+      "prev_close": 801.05
     },
     {
-      "symbol": "ULTRACEMCO.NS",
+      "symbol": "POWERINDIA.NS",
       "side": "SHORT",
-      "pct_change": -1.73,
-      "price": 12186.0,
-      "prev_close": 12400.0
+      "pct_change": -2.05,
+      "price": 32030.0,
+      "prev_close": 32700.0
     },
     {
-      "symbol": "UNIONBANK.NS",
+      "symbol": "ENRIN.NS",
       "side": "SHORT",
-      "pct_change": -1.65,
-      "price": 208.66,
-      "prev_close": 212.15
+      "pct_change": -1.99,
+      "price": 3350.1,
+      "prev_close": 3418.0
     },
     {
-      "symbol": "ADANIPOWER.NS",
+      "symbol": "CGPOWER.NS",
       "side": "SHORT",
-      "pct_change": -1.62,
-      "price": 195.25,
-      "prev_close": 198.47
+      "pct_change": -1.97,
+      "price": 812.15,
+      "prev_close": 828.45
     }
   ]
 }
