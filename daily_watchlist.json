@@ -1,55 +1,13 @@
 {
-  "date": "2026-12-04",
-  "selected_at": "2026-12-04 10:00:21",
+  "date": "2026-12-07",
+  "selected_at": "2026-12-07 10:00:21",
   "universe_source": "official NSE list (100 stocks)",
   "data_source": "Upstox",
-  "instrument_keys": {
-    "JINDALSTEL.NS": "NSE_EQ|INE749A01030",
-    "DLF.NS": "NSE_EQ|INE271C01023",
-    "POWERINDIA.NS": "NSE_EQ|INE07Y701011",
-    "ENRIN.NS": "NSE_EQ|INE1NPP01017",
-    "CGPOWER.NS": "NSE_EQ|INE067A01029"
-  },
+  "instrument_keys": {},
   "stocks_with_data": 100,
-  "green": 37,
-  "red": 63,
-  "green_pct": 37.0,
-  "nature": "BEARISH",
-  "stocks": [
-    {
-      "symbol": "JINDALSTEL.NS",
-      "side": "SHORT",
-      "pct_change": -2.43,
-      "price": 1096.7,
-      "prev_close": 1124.0
-    },
-    {
-      "symbol": "DLF.NS",
-      "side": "SHORT",
-      "pct_change": -2.36,
-      "price": 782.15,
-      "prev_close": 801.05
-    },
-    {
-      "symbol": "POWERINDIA.NS",
-      "side": "SHORT",
-      "pct_change": -2.05,
-      "price": 32030.0,
-      "prev_close": 32700.0
-    },
-    {
-      "symbol": "ENRIN.NS",
-      "side": "SHORT",
-      "pct_change": -1.99,
-      "price": 3350.1,
-      "prev_close": 3418.0
-    },
-    {
-      "symbol": "CGPOWER.NS",
-      "side": "SHORT",
-      "pct_change": -1.97,
-      "price": 812.15,
-      "prev_close": 828.45
-    }
-  ]
+  "green": 48,
+  "red": 52,
+  "green_pct": 48.0,
+  "nature": "NEUTRAL",
+  "stocks": []
 }
