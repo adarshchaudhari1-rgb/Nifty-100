@@ -1,5 +1,21 @@
 {
-  "open": {},
+  "open": {
+    "TITAN.NS": {
+      "symbol": "TITAN.NS",
+      "direction": "LONG",
+      "pattern": "Pullback Breakout",
+      "entry": 4807.5,
+      "initial_sl": 4743.1272500000005,
+      "sl": 4743.1272500000005,
+      "target": 4936.245499999999,
+      "risk": 64.37274999999954,
+      "qty": 18,
+      "position_value": 86535.0,
+      "trail_stage": "none",
+      "entry_time": "2026-12-08 10:40:00+05:30",
+      "last_checked": "2026-12-08 10:35:00+05:30"
+    }
+  },
   "closed": [
     {
       "symbol": "BANKBARODA.NS",
