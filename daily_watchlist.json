@@ -1,13 +1,55 @@
 {
-  "date": "2026-12-07",
-  "selected_at": "2026-12-07 10:00:21",
+  "date": "2026-12-08",
+  "selected_at": "2026-12-08 10:00:21",
   "universe_source": "official NSE list (100 stocks)",
   "data_source": "Upstox",
-  "instrument_keys": {},
+  "instrument_keys": {
+    "CHOLAFIN.NS": "NSE_EQ|INE121A01024",
+    "SHRIRAMFIN.NS": "NSE_EQ|INE721A01047",
+    "VBL.NS": "NSE_EQ|INE200M01039",
+    "MUTHOOTFIN.NS": "NSE_EQ|INE414G01012",
+    "TITAN.NS": "NSE_EQ|INE280A01028"
+  },
   "stocks_with_data": 100,
-  "green": 48,
-  "red": 52,
-  "green_pct": 48.0,
-  "nature": "NEUTRAL",
-  "stocks": []
+  "green": 62,
+  "red": 38,
+  "green_pct": 62.0,
+  "nature": "BULLISH",
+  "stocks": [
+    {
+      "symbol": "CHOLAFIN.NS",
+      "side": "LONG",
+      "pct_change": 3.18,
+      "price": 1771.4,
+      "prev_close": 1716.8
+    },
+    {
+      "symbol": "SHRIRAMFIN.NS",
+      "side": "LONG",
+      "pct_change": 3.01,
+      "price": 927.05,
+      "prev_close": 899.95
+    },
+    {
+      "symbol": "VBL.NS",
+      "side": "LONG",
+      "pct_change": 2.7,
+      "price": 447.15,
+      "prev_close": 435.4
+    },
+    {
+      "symbol": "MUTHOOTFIN.NS",
+      "side": "LONG",
+      "pct_change": 2.46,
+      "price": 2611.0,
+      "prev_close": 2548.4
+    },
+    {
+      "symbol": "TITAN.NS",
+      "side": "LONG",
+      "pct_change": 2.19,
+      "price": 4770.6,
+      "prev_close": 4668.4
+    }
+  ]
 }
