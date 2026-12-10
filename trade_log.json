@@ -1,5 +1,21 @@
 {
-  "open": {},
+  "open": {
+    "JSWSTEEL.NS": {
+      "symbol": "JSWSTEEL.NS",
+      "direction": "SHORT",
+      "pattern": "Pullback Breakout",
+      "entry": 1325.0,
+      "initial_sl": 1334.1667499999999,
+      "sl": 1334.1667499999999,
+      "target": 1306.6665000000003,
+      "risk": 9.166749999999865,
+      "qty": 130,
+      "position_value": 172250.0,
+      "trail_stage": "none",
+      "entry_time": "2026-12-10 12:55:00+05:30",
+      "last_checked": "2026-12-10 12:50:00+05:30"
+    }
+  },
   "closed": [
     {
       "symbol": "BANKBARODA.NS",
