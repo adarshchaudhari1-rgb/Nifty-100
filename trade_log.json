@@ -1,21 +1,5 @@
 {
-  "open": {
-    "JSWSTEEL.NS": {
-      "symbol": "JSWSTEEL.NS",
-      "direction": "SHORT",
-      "pattern": "Pullback Breakout",
-      "entry": 1325.0,
-      "initial_sl": 1334.1667499999999,
-      "sl": 1334.1667499999999,
-      "target": 1306.6665000000003,
-      "risk": 9.166749999999865,
-      "qty": 130,
-      "position_value": 172250.0,
-      "trail_stage": "none",
-      "entry_time": "2026-12-10 12:55:00+05:30",
-      "last_checked": "2026-12-10 15:05:00+05:30"
-    }
-  },
+  "open": {},
   "closed": [
     {
       "symbol": "BANKBARODA.NS",
@@ -962,9 +946,30 @@
       "pnl_pct": 0.46,
       "pnl_rupees": 397.8,
       "capital_after": 59687.63
+    },
+    {
+      "symbol": "JSWSTEEL.NS",
+      "direction": "SHORT",
+      "pattern": "Pullback Breakout",
+      "entry": 1325.0,
+      "initial_sl": 1334.1667499999999,
+      "sl": 1334.1667499999999,
+      "target": 1306.6665000000003,
+      "risk": 9.166749999999865,
+      "qty": 130,
+      "position_value": 172250.0,
+      "trail_stage": "none",
+      "entry_time": "2026-12-10 12:55:00+05:30",
+      "last_checked": "2026-12-10 15:10:00+05:30",
+      "exit_price": 1316.5,
+      "exit_time": "2026-12-10 15:10:00+05:30",
+      "outcome": "EOD",
+      "pnl_pct": 0.64,
+      "pnl_rupees": 1105.0,
+      "capital_after": 60792.63
     }
   ],
-  "capital": 59687.63,
+  "capital": 60792.63,
   "deposits_total": 4000,
   "last_deposit_month": "2026-12"
 }
