@@ -1,13 +1,55 @@
 {
-  "date": "2026-12-09",
-  "selected_at": "2026-12-09 10:00:20",
+  "date": "2026-12-10",
+  "selected_at": "2026-12-10 10:00:21",
   "universe_source": "official NSE list (100 stocks)",
   "data_source": "Upstox",
-  "instrument_keys": {},
+  "instrument_keys": {
+    "LTM.NS": "NSE_EQ|INE214T01019",
+    "HCLTECH.NS": "NSE_EQ|INE860A01027",
+    "INFY.NS": "NSE_EQ|INE009A01021",
+    "JSWSTEEL.NS": "NSE_EQ|INE019A01038",
+    "WIPRO.NS": "NSE_EQ|INE075A01022"
+  },
   "stocks_with_data": 100,
-  "green": 50,
-  "red": 50,
-  "green_pct": 50.0,
-  "nature": "NEUTRAL",
-  "stocks": []
+  "green": 42,
+  "red": 57,
+  "green_pct": 42.4,
+  "nature": "BEARISH",
+  "stocks": [
+    {
+      "symbol": "LTM.NS",
+      "side": "SHORT",
+      "pct_change": -2.42,
+      "price": 4459.3,
+      "prev_close": 4570.0
+    },
+    {
+      "symbol": "HCLTECH.NS",
+      "side": "SHORT",
+      "pct_change": -2.2,
+      "price": 1569.3,
+      "prev_close": 1604.6
+    },
+    {
+      "symbol": "INFY.NS",
+      "side": "SHORT",
+      "pct_change": -2.06,
+      "price": 1227.0,
+      "prev_close": 1252.8
+    },
+    {
+      "symbol": "JSWSTEEL.NS",
+      "side": "SHORT",
+      "pct_change": -1.97,
+      "price": 1331.8,
+      "prev_close": 1358.6
+    },
+    {
+      "symbol": "WIPRO.NS",
+      "side": "SHORT",
+      "pct_change": -1.94,
+      "price": 200.33,
+      "prev_close": 204.29
+    }
+  ]
 }
