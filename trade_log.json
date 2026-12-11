@@ -1,5 +1,21 @@
 {
-  "open": {},
+  "open": {
+    "ADANIGREEN.NS": {
+      "symbol": "ADANIGREEN.NS",
+      "direction": "SHORT",
+      "pattern": "Pullback Breakout",
+      "entry": 1147.0,
+      "initial_sl": 1153.5765,
+      "sl": 1153.5765,
+      "target": 1133.8470000000002,
+      "risk": 6.576499999999896,
+      "qty": 184,
+      "position_value": 211048.0,
+      "trail_stage": "none",
+      "entry_time": "2026-12-11 11:20:00+05:30",
+      "last_checked": "2026-12-11 11:15:00+05:30"
+    }
+  },
   "closed": [
     {
       "symbol": "BANKBARODA.NS",
