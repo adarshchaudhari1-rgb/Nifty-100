@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-10",
-  "selected_at": "2026-12-10 10:00:21",
+  "date": "2026-12-11",
+  "selected_at": "2026-12-11 10:00:21",
   "universe_source": "official NSE list (100 stocks)",
   "data_source": "Upstox",
   "instrument_keys": {
-    "LTM.NS": "NSE_EQ|INE214T01019",
-    "HCLTECH.NS": "NSE_EQ|INE860A01027",
-    "INFY.NS": "NSE_EQ|INE009A01021",
-    "JSWSTEEL.NS": "NSE_EQ|INE019A01038",
-    "WIPRO.NS": "NSE_EQ|INE075A01022"
+    "MUTHOOTFIN.NS": "NSE_EQ|INE414G01012",
+    "HINDZINC.NS": "NSE_EQ|INE267A01025",
+    "POWERINDIA.NS": "NSE_EQ|INE07Y701011",
+    "ADANIGREEN.NS": "NSE_EQ|INE364U01010",
+    "JINDALSTEL.NS": "NSE_EQ|INE749A01030"
   },
   "stocks_with_data": 100,
   "green": 42,
-  "red": 57,
-  "green_pct": 42.4,
+  "red": 58,
+  "green_pct": 42.0,
   "nature": "BEARISH",
   "stocks": [
     {
-      "symbol": "LTM.NS",
+      "symbol": "MUTHOOTFIN.NS",
       "side": "SHORT",
-      "pct_change": -2.42,
-      "price": 4459.3,
-      "prev_close": 4570.0
+      "pct_change": -3.01,
+      "price": 2490.1,
+      "prev_close": 2567.3
     },
     {
-      "symbol": "HCLTECH.NS",
+      "symbol": "HINDZINC.NS",
       "side": "SHORT",
-      "pct_change": -2.2,
-      "price": 1569.3,
-      "prev_close": 1604.6
+      "pct_change": -2.75,
+      "price": 526.1,
+      "prev_close": 541.0
     },
     {
-      "symbol": "INFY.NS",
+      "symbol": "POWERINDIA.NS",
       "side": "SHORT",
-      "pct_change": -2.06,
-      "price": 1227.0,
-      "prev_close": 1252.8
+      "pct_change": -2.73,
+      "price": 30690.0,
+      "prev_close": 31550.0
     },
     {
-      "symbol": "JSWSTEEL.NS",
+      "symbol": "ADANIGREEN.NS",
       "side": "SHORT",
-      "pct_change": -1.97,
-      "price": 1331.8,
-      "prev_close": 1358.6
+      "pct_change": -2.11,
+      "price": 1160.0,
+      "prev_close": 1185.0
     },
     {
-      "symbol": "WIPRO.NS",
+      "symbol": "JINDALSTEL.NS",
       "side": "SHORT",
-      "pct_change": -1.94,
-      "price": 200.33,
-      "prev_close": 204.29
+      "pct_change": -1.99,
+      "price": 1100.0,
+      "prev_close": 1122.3
     }
   ]
 }
