@@ -1,55 +1,13 @@
 {
-  "date": "2026-12-11",
-  "selected_at": "2026-12-11 10:00:21",
+  "date": "2026-12-14",
+  "selected_at": "2026-12-14 10:00:20",
   "universe_source": "official NSE list (100 stocks)",
   "data_source": "Upstox",
-  "instrument_keys": {
-    "MUTHOOTFIN.NS": "NSE_EQ|INE414G01012",
-    "HINDZINC.NS": "NSE_EQ|INE267A01025",
-    "POWERINDIA.NS": "NSE_EQ|INE07Y701011",
-    "ADANIGREEN.NS": "NSE_EQ|INE364U01010",
-    "JINDALSTEL.NS": "NSE_EQ|INE749A01030"
-  },
+  "instrument_keys": {},
   "stocks_with_data": 100,
-  "green": 42,
-  "red": 58,
-  "green_pct": 42.0,
-  "nature": "BEARISH",
-  "stocks": [
-    {
-      "symbol": "MUTHOOTFIN.NS",
-      "side": "SHORT",
-      "pct_change": -3.01,
-      "price": 2490.1,
-      "prev_close": 2567.3
-    },
-    {
-      "symbol": "HINDZINC.NS",
-      "side": "SHORT",
-      "pct_change": -2.75,
-      "price": 526.1,
-      "prev_close": 541.0
-    },
-    {
-      "symbol": "POWERINDIA.NS",
-      "side": "SHORT",
-      "pct_change": -2.73,
-      "price": 30690.0,
-      "prev_close": 31550.0
-    },
-    {
-      "symbol": "ADANIGREEN.NS",
-      "side": "SHORT",
-      "pct_change": -2.11,
-      "price": 1160.0,
-      "prev_close": 1185.0
-    },
-    {
-      "symbol": "JINDALSTEL.NS",
-      "side": "SHORT",
-      "pct_change": -1.99,
-      "price": 1100.0,
-      "prev_close": 1122.3
-    }
-  ]
+  "green": 49,
+  "red": 50,
+  "green_pct": 49.5,
+  "nature": "NEUTRAL",
+  "stocks": []
 }
