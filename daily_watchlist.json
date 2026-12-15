@@ -1,13 +1,55 @@
 {
-  "date": "2026-12-14",
-  "selected_at": "2026-12-14 10:00:20",
+  "date": "2026-12-15",
+  "selected_at": "2026-12-15 10:00:20",
   "universe_source": "official NSE list (100 stocks)",
   "data_source": "Upstox",
-  "instrument_keys": {},
+  "instrument_keys": {
+    "GAIL.NS": "NSE_EQ|INE129A01019",
+    "VEDL.NS": "NSE_EQ|INE205A01025",
+    "HDFCAMC.NS": "NSE_EQ|INE127D01025",
+    "AMBUJACEM.NS": "NSE_EQ|INE079A01024",
+    "INFY.NS": "NSE_EQ|INE009A01021"
+  },
   "stocks_with_data": 100,
-  "green": 49,
-  "red": 50,
-  "green_pct": 49.5,
-  "nature": "NEUTRAL",
-  "stocks": []
+  "green": 26,
+  "red": 73,
+  "green_pct": 26.3,
+  "nature": "BEARISH",
+  "stocks": [
+    {
+      "symbol": "GAIL.NS",
+      "side": "SHORT",
+      "pct_change": -4.99,
+      "price": 190.85,
+      "prev_close": 200.88
+    },
+    {
+      "symbol": "VEDL.NS",
+      "side": "SHORT",
+      "pct_change": -2.18,
+      "price": 229.07,
+      "prev_close": 234.17
+    },
+    {
+      "symbol": "HDFCAMC.NS",
+      "side": "SHORT",
+      "pct_change": -1.62,
+      "price": 2713.2,
+      "prev_close": 2758.0
+    },
+    {
+      "symbol": "AMBUJACEM.NS",
+      "side": "SHORT",
+      "pct_change": -1.51,
+      "price": 359.4,
+      "prev_close": 364.9
+    },
+    {
+      "symbol": "INFY.NS",
+      "side": "SHORT",
+      "pct_change": -1.46,
+      "price": 1171.8,
+      "prev_close": 1189.2
+    }
+  ]
 }
