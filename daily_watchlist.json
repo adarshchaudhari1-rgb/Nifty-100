@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-15",
-  "selected_at": "2026-12-15 10:00:20",
+  "date": "2026-12-16",
+  "selected_at": "2026-12-16 10:00:20",
   "universe_source": "official NSE list (100 stocks)",
   "data_source": "Upstox",
   "instrument_keys": {
-    "GAIL.NS": "NSE_EQ|INE129A01019",
-    "VEDL.NS": "NSE_EQ|INE205A01025",
-    "HDFCAMC.NS": "NSE_EQ|INE127D01025",
-    "AMBUJACEM.NS": "NSE_EQ|INE079A01024",
-    "INFY.NS": "NSE_EQ|INE009A01021"
+    "HCLTECH.NS": "NSE_EQ|INE860A01027",
+    "UNIONBANK.NS": "NSE_EQ|INE692A01016",
+    "INFY.NS": "NSE_EQ|INE009A01021",
+    "LTM.NS": "NSE_EQ|INE214T01019",
+    "CANBK.NS": "NSE_EQ|INE476A01022"
   },
   "stocks_with_data": 100,
-  "green": 26,
-  "red": 73,
-  "green_pct": 26.3,
+  "green": 36,
+  "red": 63,
+  "green_pct": 36.4,
   "nature": "BEARISH",
   "stocks": [
     {
-      "symbol": "GAIL.NS",
+      "symbol": "HCLTECH.NS",
       "side": "SHORT",
-      "pct_change": -4.99,
-      "price": 190.85,
-      "prev_close": 200.88
+      "pct_change": -3.58,
+      "price": 1474.0,
+      "prev_close": 1528.8
     },
     {
-      "symbol": "VEDL.NS",
+      "symbol": "UNIONBANK.NS",
       "side": "SHORT",
-      "pct_change": -2.18,
-      "price": 229.07,
-      "prev_close": 234.17
-    },
-    {
-      "symbol": "HDFCAMC.NS",
-      "side": "SHORT",
-      "pct_change": -1.62,
-      "price": 2713.2,
-      "prev_close": 2758.0
-    },
-    {
-      "symbol": "AMBUJACEM.NS",
-      "side": "SHORT",
-      "pct_change": -1.51,
-      "price": 359.4,
-      "prev_close": 364.9
+      "pct_change": -3.55,
+      "price": 198.31,
+      "prev_close": 205.6
     },
     {
       "symbol": "INFY.NS",
       "side": "SHORT",
-      "pct_change": -1.46,
-      "price": 1171.8,
-      "prev_close": 1189.2
+      "pct_change": -3.18,
+      "price": 1127.1,
+      "prev_close": 1164.1
+    },
+    {
+      "symbol": "LTM.NS",
+      "side": "SHORT",
+      "pct_change": -2.96,
+      "price": 4345.0,
+      "prev_close": 4477.4
+    },
+    {
+      "symbol": "CANBK.NS",
+      "side": "SHORT",
+      "pct_change": -2.6,
+      "price": 126.37,
+      "prev_close": 129.74
     }
   ]
 }
