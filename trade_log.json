@@ -1,5 +1,21 @@
 {
-  "open": {},
+  "open": {
+    "HCLTECH.NS": {
+      "symbol": "HCLTECH.NS",
+      "direction": "SHORT",
+      "pattern": "Pullback Breakout",
+      "entry": 1468.9,
+      "initial_sl": 1476.7379999999998,
+      "sl": 1476.7379999999998,
+      "target": 1453.2240000000006,
+      "risk": 7.837999999999738,
+      "qty": 152,
+      "position_value": 223272.8,
+      "trail_stage": "none",
+      "entry_time": "2026-12-16 12:10:00+05:30",
+      "last_checked": "2026-12-16 12:05:00+05:30"
+    }
+  },
   "closed": [
     {
       "symbol": "BANKBARODA.NS",
