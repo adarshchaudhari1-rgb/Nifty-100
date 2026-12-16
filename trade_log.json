@@ -1,21 +1,5 @@
 {
-  "open": {
-    "HCLTECH.NS": {
-      "symbol": "HCLTECH.NS",
-      "direction": "SHORT",
-      "pattern": "Pullback Breakout",
-      "entry": 1468.9,
-      "initial_sl": 1476.7379999999998,
-      "sl": 1476.7379999999998,
-      "target": 1453.2240000000006,
-      "risk": 7.837999999999738,
-      "qty": 152,
-      "position_value": 223272.8,
-      "trail_stage": "none",
-      "entry_time": "2026-12-16 12:10:00+05:30",
-      "last_checked": "2026-12-16 15:05:00+05:30"
-    }
-  },
+  "open": {},
   "closed": [
     {
       "symbol": "BANKBARODA.NS",
@@ -1004,9 +988,30 @@
       "pnl_pct": -0.57,
       "pnl_rupees": -1210.08,
       "capital_after": 59582.55
+    },
+    {
+      "symbol": "HCLTECH.NS",
+      "direction": "SHORT",
+      "pattern": "Pullback Breakout",
+      "entry": 1468.9,
+      "initial_sl": 1476.7379999999998,
+      "sl": 1476.7379999999998,
+      "target": 1453.2240000000006,
+      "risk": 7.837999999999738,
+      "qty": 152,
+      "position_value": 223272.8,
+      "trail_stage": "none",
+      "entry_time": "2026-12-16 12:10:00+05:30",
+      "last_checked": "2026-12-16 15:10:00+05:30",
+      "exit_price": 1464.9,
+      "exit_time": "2026-12-16 15:10:00+05:30",
+      "outcome": "EOD",
+      "pnl_pct": 0.27,
+      "pnl_rupees": 608.0,
+      "capital_after": 60190.55
     }
   ],
-  "capital": 59582.55,
+  "capital": 60190.55,
   "deposits_total": 4000,
   "last_deposit_month": "2026-12"
 }
