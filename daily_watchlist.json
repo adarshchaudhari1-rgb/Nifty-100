@@ -1,55 +1,13 @@
 {
-  "date": "2026-12-17",
-  "selected_at": "2026-12-17 10:00:21",
+  "date": "2026-12-18",
+  "selected_at": "2026-12-18 10:00:21",
   "universe_source": "official NSE list (100 stocks)",
   "data_source": "Upstox",
-  "instrument_keys": {
-    "INDIGO.NS": "NSE_EQ|INE646L01027",
-    "GODREJCP.NS": "NSE_EQ|INE102D01028",
-    "SHRIRAMFIN.NS": "NSE_EQ|INE721A01047",
-    "BPCL.NS": "NSE_EQ|INE029A01011",
-    "BSE.NS": "NSE_EQ|INE118H01025"
-  },
+  "instrument_keys": {},
   "stocks_with_data": 100,
-  "green": 20,
-  "red": 80,
-  "green_pct": 20.0,
-  "nature": "BEARISH",
-  "stocks": [
-    {
-      "symbol": "INDIGO.NS",
-      "side": "SHORT",
-      "pct_change": -2.97,
-      "price": 5628.0,
-      "prev_close": 5800.0
-    },
-    {
-      "symbol": "GODREJCP.NS",
-      "side": "SHORT",
-      "pct_change": -2.52,
-      "price": 883.65,
-      "prev_close": 906.5
-    },
-    {
-      "symbol": "SHRIRAMFIN.NS",
-      "side": "SHORT",
-      "pct_change": -2.28,
-      "price": 867.7,
-      "prev_close": 887.9
-    },
-    {
-      "symbol": "BPCL.NS",
-      "side": "SHORT",
-      "pct_change": -2.27,
-      "price": 290.3,
-      "prev_close": 297.05
-    },
-    {
-      "symbol": "BSE.NS",
-      "side": "SHORT",
-      "pct_change": -2.21,
-      "price": 3948.7,
-      "prev_close": 4038.0
-    }
-  ]
+  "green": 48,
+  "red": 52,
+  "green_pct": 48.0,
+  "nature": "NEUTRAL",
+  "stocks": []
 }
