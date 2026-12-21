@@ -1,13 +1,55 @@
 {
-  "date": "2026-12-18",
-  "selected_at": "2026-12-18 10:00:21",
+  "date": "2026-12-21",
+  "selected_at": "2026-12-21 10:00:21",
   "universe_source": "official NSE list (100 stocks)",
   "data_source": "Upstox",
-  "instrument_keys": {},
+  "instrument_keys": {
+    "ADANIENT.NS": "NSE_EQ|INE423A01024",
+    "PNB.NS": "NSE_EQ|INE160A01022",
+    "DRREDDY.NS": "NSE_EQ|INE089A01031",
+    "AMBUJACEM.NS": "NSE_EQ|INE079A01024",
+    "UNIONBANK.NS": "NSE_EQ|INE692A01016"
+  },
   "stocks_with_data": 100,
-  "green": 48,
-  "red": 52,
-  "green_pct": 48.0,
-  "nature": "NEUTRAL",
-  "stocks": []
+  "green": 32,
+  "red": 68,
+  "green_pct": 32.0,
+  "nature": "BEARISH",
+  "stocks": [
+    {
+      "symbol": "ADANIENT.NS",
+      "side": "SHORT",
+      "pct_change": -4.51,
+      "price": 2278.3,
+      "prev_close": 2385.8
+    },
+    {
+      "symbol": "PNB.NS",
+      "side": "SHORT",
+      "pct_change": -3.13,
+      "price": 144.05,
+      "prev_close": 148.7
+    },
+    {
+      "symbol": "DRREDDY.NS",
+      "side": "SHORT",
+      "pct_change": -2.93,
+      "price": 1345.1,
+      "prev_close": 1385.7
+    },
+    {
+      "symbol": "AMBUJACEM.NS",
+      "side": "SHORT",
+      "pct_change": -2.76,
+      "price": 331.6,
+      "prev_close": 341.0
+    },
+    {
+      "symbol": "UNIONBANK.NS",
+      "side": "SHORT",
+      "pct_change": -2.51,
+      "price": 201.32,
+      "prev_close": 206.5
+    }
+  ]
 }
