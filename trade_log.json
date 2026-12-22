@@ -1,21 +1,5 @@
 {
-  "open": {
-    "ADANIGREEN.NS": {
-      "symbol": "ADANIGREEN.NS",
-      "direction": "SHORT",
-      "pattern": "Pullback Breakout",
-      "entry": 1070.9,
-      "initial_sl": 1079.83965,
-      "sl": 1070.9,
-      "target": 1053.0207000000005,
-      "risk": 8.939649999999801,
-      "qty": 134,
-      "position_value": 143500.6,
-      "trail_stage": "breakeven",
-      "entry_time": "2026-12-22 10:40:00+05:30",
-      "last_checked": "2026-12-22 12:35:00+05:30"
-    }
-  },
+  "open": {},
   "closed": [
     {
       "symbol": "BANKBARODA.NS",
@@ -1025,9 +1009,30 @@
       "pnl_pct": 0.27,
       "pnl_rupees": 608.0,
       "capital_after": 60190.55
+    },
+    {
+      "symbol": "ADANIGREEN.NS",
+      "direction": "SHORT",
+      "pattern": "Pullback Breakout",
+      "entry": 1070.9,
+      "initial_sl": 1079.83965,
+      "sl": 1070.9,
+      "target": 1053.0207000000005,
+      "risk": 8.939649999999801,
+      "qty": 134,
+      "position_value": 143500.6,
+      "trail_stage": "breakeven",
+      "entry_time": "2026-12-22 10:40:00+05:30",
+      "last_checked": "2026-12-22 12:35:00+05:30",
+      "exit_price": 1053.02,
+      "exit_time": "2026-12-22 12:40:00+05:30",
+      "outcome": "TARGET",
+      "pnl_pct": 1.67,
+      "pnl_rupees": 2395.83,
+      "capital_after": 62586.38
     }
   ],
-  "capital": 60190.55,
+  "capital": 62586.38,
   "deposits_total": 4000,
   "last_deposit_month": "2026-12"
 }
