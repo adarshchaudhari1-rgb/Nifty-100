@@ -1,5 +1,21 @@
 {
-  "open": {},
+  "open": {
+    "BOSCHLTD.NS": {
+      "symbol": "BOSCHLTD.NS",
+      "direction": "SHORT",
+      "pattern": "Pullback Breakout",
+      "entry": 2945.0,
+      "initial_sl": 2986.4925,
+      "sl": 2986.4925,
+      "target": 2862.0150000000003,
+      "risk": 41.492499999999836,
+      "qty": 30,
+      "position_value": 88350.0,
+      "trail_stage": "none",
+      "entry_time": "2026-12-24 10:40:00+05:30",
+      "last_checked": "2026-12-24 10:40:00+05:30"
+    }
+  },
   "closed": [
     {
       "symbol": "BANKBARODA.NS",
