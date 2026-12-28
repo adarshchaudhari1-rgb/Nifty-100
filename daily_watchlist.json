@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-24",
-  "selected_at": "2026-12-24 10:00:20",
+  "date": "2026-12-28",
+  "selected_at": "2026-12-28 10:00:21",
   "universe_source": "official NSE list (100 stocks)",
   "data_source": "Upstox",
   "instrument_keys": {
     "BOSCHLTD.NS": "NSE_EQ|INE323A01034",
-    "BHARTIARTL.NS": "NSE_EQ|INE397D01024",
-    "HINDUNILVR.NS": "NSE_EQ|INE030A01027",
-    "TECHM.NS": "NSE_EQ|INE669C01036",
-    "GODREJCP.NS": "NSE_EQ|INE102D01028"
+    "ADANIGREEN.NS": "NSE_EQ|INE364U01010",
+    "AMBUJACEM.NS": "NSE_EQ|INE079A01024",
+    "BSE.NS": "NSE_EQ|INE118H01025",
+    "ADANIENT.NS": "NSE_EQ|INE423A01024"
   },
   "stocks_with_data": 100,
-  "green": 23,
-  "red": 77,
-  "green_pct": 23.0,
+  "green": 18,
+  "red": 82,
+  "green_pct": 18.0,
   "nature": "BEARISH",
   "stocks": [
     {
       "symbol": "BOSCHLTD.NS",
       "side": "SHORT",
-      "pct_change": -7.65,
-      "price": 3020.0,
-      "prev_close": 3270.0
+      "pct_change": -4.31,
+      "price": 2775.0,
+      "prev_close": 2900.0
     },
     {
-      "symbol": "BHARTIARTL.NS",
+      "symbol": "ADANIGREEN.NS",
       "side": "SHORT",
-      "pct_change": -2.0,
-      "price": 1950.2,
-      "prev_close": 1990.0
+      "pct_change": -2.7,
+      "price": 1043.2,
+      "prev_close": 1072.2
     },
     {
-      "symbol": "HINDUNILVR.NS",
+      "symbol": "AMBUJACEM.NS",
       "side": "SHORT",
-      "pct_change": -1.65,
-      "price": 2152.8,
-      "prev_close": 2189.0
+      "pct_change": -2.33,
+      "price": 320.25,
+      "prev_close": 327.9
     },
     {
-      "symbol": "TECHM.NS",
+      "symbol": "BSE.NS",
       "side": "SHORT",
-      "pct_change": -1.56,
-      "price": 909.7,
-      "prev_close": 924.1
+      "pct_change": -2.27,
+      "price": 4154.6,
+      "prev_close": 4251.0
     },
     {
-      "symbol": "GODREJCP.NS",
+      "symbol": "ADANIENT.NS",
       "side": "SHORT",
-      "pct_change": -1.48,
-      "price": 857.1,
-      "prev_close": 870.0
+      "pct_change": -1.85,
+      "price": 2244.6,
+      "prev_close": 2286.8
     }
   ]
 }
