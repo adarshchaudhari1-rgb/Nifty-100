@@ -152,6 +152,11 @@
     <div class="scroll" id="days"></div>
   </section>
 
+  <section>
+    <h2>Top 10 vs top 5 &middot; replay</h2>
+    <div class="scroll" id="replay"><div class="empty">Loading&hellip;</div></div>
+  </section>
+
   <div class="foot" id="foot"></div>
 </div>
 
@@ -331,11 +336,34 @@ function render(log, wl, run) {
     " IST · refreshes every 4 minutes · the agent saves new trades about every 5 minutes. Profit figures exclude brokerage, taxes and slippage.";
 }
 
+function renderReplay(rp, log) {
+  const el = $("replay");
+  if (!rp || !rp.top10) { el.innerHTML = `<div class="empty">No replay saved yet.</div>`; return; }
+  const real = (log.closed || []).filter((t) => dateOf(t.exit_time) >= rp.from && dateOf(t.exit_time) <= rp.to);
+  const rs = { trades: real.length, wins: real.filter((t) => t.pnl_rupees > 0).length,
+               pnl: real.reduce((a, t) => a + t.pnl_rupees, 0) };
+  const col = (o) => [o.trades, o.trades ? Math.round((o.wins / o.trades) * 100) + "%" : "-", o.pnl];
+  const rows = [["Real paper log", col(rs), "Rules changed during October"],
+                ["Today's rules, top 5", col(rp.top5), "What we ran until 29 Dec"],
+                ["Today's rules, top 10", col(rp.top10), "Live from 30 Dec"]];
+  el.innerHTML = `<div class="muted" style="font-size:12px;margin-bottom:8px">${esc(rp.from)} to ${esc(rp.to)}. ${esc(rp.note || "")}</div>` +
+    table([["Version"], ["Trades", "r"], ["Win rate", "r"], ["Trading profit", "r"], ["Note"]],
+      rows.map(([n, c, note]) => `<tr><td class="sym">${n}</td><td class="r num">${c[0]}</td><td class="r num">${c[1]}</td><td class="r num ${cls(c[2])}">${sgn(c[2], 0)}</td><td class="muted">${note}</td></tr>`)) +
+    `<details style="margin-top:10px"><summary class="muted" style="cursor:pointer">Top-10 replay trades (${rp.top10.closed.length})</summary>` +
+    table([["Date"], ["Stock"], ["Side"], ["In"], ["Out"], ["Result"], ["Profit", "r"]],
+      [...rp.top10.closed].reverse().map((t) => `<tr><td class="num">${esc(dateOf(t.entry_time))}</td><td class="sym">${esc(name(t.symbol))}</td>
+        <td><span class="chip ${t.direction === "SHORT" ? "short" : "long"}">${esc(t.direction)}</span></td>
+        <td class="num">${esc(hhmm(t.entry_time))}</td><td class="num">${esc(hhmm(t.exit_time))}</td>
+        <td><span class="chip stage">${esc(String(t.outcome).replace(/_/g, " ").toLowerCase())}</span></td>
+        <td class="r num ${cls(t.pnl_rupees)}">${sgn(t.pnl_rupees, 2)}</td></tr>`)) + `</details>`;
+}
+
 async function load() {
   const btn = $("refresh"); btn.disabled = true; btn.textContent = "Refreshing…";
   try {
-    const [log, wl, run] = await Promise.all([getFile("trade_log.json"), getFile("daily_watchlist.json").catch(() => null), getAgentRun()]);
+    const [log, wl, run, rp] = await Promise.all([getFile("trade_log.json"), getFile("daily_watchlist.json").catch(() => null), getAgentRun(), getFile("replay_top10.json").catch(() => null)]);
     render(log, wl, run);
+    try { renderReplay(rp, log); } catch (e) { $("replay").innerHTML = `<div class="empty">Replay could not be shown.</div>`; }
   } catch (e) {
     const ban = $("banner"); ban.hidden = false; ban.className = "banner down";
     ban.textContent = "Could not load data from GitHub (" + e.message + "). Try Refresh in a minute.";
