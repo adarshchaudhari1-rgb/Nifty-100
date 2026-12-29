@@ -31,7 +31,7 @@ SQUARE_OFF_TIME = dtime(15, 15) # any trade still open is closed at this time (i
 BULLISH_MIN_GREEN_PCT = 55      # green stocks >= this % of (green + red)  -> BULLISH day
 BEARISH_MAX_GREEN_PCT = 45      # green stocks <= this %                    -> BEARISH day
                                 # anything in between                      -> NEUTRAL, no trades
-TOP_N = 5                       # how many stocks to watch (per side)
+TOP_N = 10                      # how many stocks to watch (per side); top 10 since 29 Dec 2026
 NEUTRAL_TRADES_BOTH_SIDES = False # on a NEUTRAL day, watch the TOP_N gainers (longs) AND the TOP_N losers (shorts)
 TRADE_ON_BULLISH = True         # take longs on BULLISH days
 TRADE_ON_BEARISH = True         # take shorts on BEARISH days (backtest: +Rs 1.04 lakh over 3 years with the current rules)

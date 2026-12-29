@@ -5,7 +5,7 @@ GitHub Actions runs `python agent.py` every 5 minutes from 10:00 to 15:30 IST.
 Each run does one pass:
 
   1. First run of the day: scan Nifty 100, decide BULLISH / BEARISH / NEUTRAL,
-     pick the top 5 stocks in that direction, save them (daily_watchlist.json).
+     pick the top 10 stocks in that direction, save them (daily_watchlist.json).
   2. Every run: for those 5 stocks, manage any open trade (SL / target / trailing
      SL / 3:15 PM square-off) and look for a fresh pullback/range breakout.
 
