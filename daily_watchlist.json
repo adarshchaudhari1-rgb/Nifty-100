@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-28",
-  "selected_at": "2026-12-28 10:00:21",
+  "date": "2026-12-29",
+  "selected_at": "2026-12-29 10:00:20",
   "universe_source": "official NSE list (100 stocks)",
   "data_source": "Upstox",
   "instrument_keys": {
-    "BOSCHLTD.NS": "NSE_EQ|INE323A01034",
-    "ADANIGREEN.NS": "NSE_EQ|INE364U01010",
-    "AMBUJACEM.NS": "NSE_EQ|INE079A01024",
-    "BSE.NS": "NSE_EQ|INE118H01025",
-    "ADANIENT.NS": "NSE_EQ|INE423A01024"
+    "TATACONSUM.NS": "NSE_EQ|INE192A01025",
+    "HAL.NS": "NSE_EQ|INE066F01020",
+    "VAML.NS": "NSE_EQ|INE1CDF01017",
+    "VBL.NS": "NSE_EQ|INE200M01039",
+    "BEL.NS": "NSE_EQ|INE263A01024"
   },
   "stocks_with_data": 100,
-  "green": 18,
-  "red": 82,
-  "green_pct": 18.0,
+  "green": 44,
+  "red": 55,
+  "green_pct": 44.4,
   "nature": "BEARISH",
   "stocks": [
     {
-      "symbol": "BOSCHLTD.NS",
+      "symbol": "TATACONSUM.NS",
       "side": "SHORT",
-      "pct_change": -4.31,
-      "price": 2775.0,
-      "prev_close": 2900.0
+      "pct_change": -4.92,
+      "price": 1069.5,
+      "prev_close": 1124.8
     },
     {
-      "symbol": "ADANIGREEN.NS",
+      "symbol": "HAL.NS",
       "side": "SHORT",
-      "pct_change": -2.7,
-      "price": 1043.2,
-      "prev_close": 1072.2
+      "pct_change": -3.32,
+      "price": 5457.5,
+      "prev_close": 5645.0
     },
     {
-      "symbol": "AMBUJACEM.NS",
+      "symbol": "VAML.NS",
       "side": "SHORT",
-      "pct_change": -2.33,
-      "price": 320.25,
-      "prev_close": 327.9
+      "pct_change": -1.84,
+      "price": 341.8,
+      "prev_close": 348.2
     },
     {
-      "symbol": "BSE.NS",
+      "symbol": "VBL.NS",
       "side": "SHORT",
-      "pct_change": -2.27,
-      "price": 4154.6,
-      "prev_close": 4251.0
+      "pct_change": -1.53,
+      "price": 416.3,
+      "prev_close": 422.75
     },
     {
-      "symbol": "ADANIENT.NS",
+      "symbol": "BEL.NS",
       "side": "SHORT",
-      "pct_change": -1.85,
-      "price": 2244.6,
-      "prev_close": 2286.8
+      "pct_change": -1.46,
+      "price": 407.75,
+      "prev_close": 413.8
     }
   ]
 }
