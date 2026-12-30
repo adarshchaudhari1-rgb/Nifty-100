@@ -344,8 +344,8 @@ function renderReplay(rp, log) {
                pnl: real.reduce((a, t) => a + t.pnl_rupees, 0) };
   const col = (o) => [o.trades, o.trades ? Math.round((o.wins / o.trades) * 100) + "%" : "-", o.pnl];
   const rows = [["Real paper log", col(rs), "Rules changed during October"],
-                ["Today's rules, top 5", col(rp.top5), "What we ran until 29 Dec"],
-                ["Today's rules, top 10", col(rp.top10), "Live from 30 Dec"]];
+                ["Today's rules, top 5", col(rp.top5), "Live rule (top 10 was tried on 30 Dec only)"],
+                ["Today's rules, top 10", col(rp.top10), "Dropped: lost money in 2022 and 2023"]];
   el.innerHTML = `<div class="muted" style="font-size:12px;margin-bottom:8px">${esc(rp.from)} to ${esc(rp.to)}. ${esc(rp.note || "")}</div>` +
     table([["Version"], ["Trades", "r"], ["Win rate", "r"], ["Trading profit", "r"], ["Note"]],
       rows.map(([n, c, note]) => `<tr><td class="sym">${n}</td><td class="r num">${c[0]}</td><td class="r num">${c[1]}</td><td class="r num ${cls(c[2])}">${sgn(c[2], 0)}</td><td class="muted">${note}</td></tr>`)) +
