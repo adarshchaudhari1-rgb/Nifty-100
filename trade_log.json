@@ -1,5 +1,21 @@
 {
-  "open": {},
+  "open": {
+    "SUNPHARMA.NS": {
+      "symbol": "SUNPHARMA.NS",
+      "direction": "SHORT",
+      "pattern": "Pullback Breakout",
+      "entry": 2125.6,
+      "initial_sl": 2138.96895,
+      "sl": 2138.96895,
+      "target": 2098.8621,
+      "risk": 13.36895000000004,
+      "qty": 91,
+      "position_value": 193429.6,
+      "trail_stage": "none",
+      "entry_time": "2026-12-31 11:05:00+05:30",
+      "last_checked": "2026-12-31 11:00:00+05:30"
+    }
+  },
   "closed": [
     {
       "symbol": "BANKBARODA.NS",
