@@ -24,7 +24,7 @@ COMPOUNDING = True             # scale ALL the Rs amounts above with capital (at
 # ---------------- Daily timeline ----------------
 SELECTION_TIME = dtime(10, 0)   # market-nature scan + top-5 selection uses prices as of this time
 FIRST_ENTRY_TIME = dtime(10, 30) # no entries from candles starting before this (skips the noisy first half hour)
-LAST_ENTRY_TIME = dtime(13, 55) # last candle that may trigger an entry starts 1:55 PM (closes 2:00 PM) -> no new trades after 2 PM
+LAST_ENTRY_TIME = dtime(14, 40) # last candle that may trigger an entry starts 2:40 PM (closes 2:45 PM) -> no new trades after 2:45 PM (from 1 Jan 2027)
 SQUARE_OFF_TIME = dtime(15, 15) # any trade still open is closed at this time (intraday leverage)
 
 # ---------------- Market nature (Nifty 100 breadth) ----------------
