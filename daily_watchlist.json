@@ -1,95 +1,55 @@
 {
-  "date": "2026-12-30",
-  "selected_at": "2026-12-30 10:00:21",
+  "date": "2026-12-31",
+  "selected_at": "2026-12-31 10:00:21",
   "universe_source": "official NSE list (100 stocks)",
   "data_source": "Upstox",
   "instrument_keys": {
-    "BAJAJFINSV.NS": "NSE_EQ|INE918I01026",
-    "GAIL.NS": "NSE_EQ|INE129A01019",
-    "TRENT.NS": "NSE_EQ|INE849A01020",
-    "DMART.NS": "NSE_EQ|INE192R01011",
-    "BAJFINANCE.NS": "NSE_EQ|INE296A01032",
-    "INDIGO.NS": "NSE_EQ|INE646L01027",
-    "UNIONBANK.NS": "NSE_EQ|INE692A01016",
-    "ADANIPORTS.NS": "NSE_EQ|INE742F01042",
-    "AMBUJACEM.NS": "NSE_EQ|INE079A01024",
-    "LTM.NS": "NSE_EQ|INE214T01019"
+    "ULTRACEMCO.NS": "NSE_EQ|INE481G01011",
+    "SUNPHARMA.NS": "NSE_EQ|INE044A01036",
+    "TMPV.NS": "NSE_EQ|INE155A01022",
+    "BANKBARODA.NS": "NSE_EQ|INE028A01039",
+    "BAJFINANCE.NS": "NSE_EQ|INE296A01032"
   },
   "stocks_with_data": 100,
-  "green": 78,
-  "red": 22,
-  "green_pct": 78.0,
-  "nature": "BULLISH",
+  "green": 45,
+  "red": 55,
+  "green_pct": 45.0,
+  "nature": "BEARISH",
   "stocks": [
     {
-      "symbol": "BAJAJFINSV.NS",
-      "side": "LONG",
-      "pct_change": 2.75,
-      "price": 1863.7,
-      "prev_close": 1813.9
+      "symbol": "ULTRACEMCO.NS",
+      "side": "SHORT",
+      "pct_change": -3.79,
+      "price": 11540.0,
+      "prev_close": 11995.0
     },
     {
-      "symbol": "GAIL.NS",
-      "side": "LONG",
-      "pct_change": 2.39,
-      "price": 183.27,
-      "prev_close": 179.0
+      "symbol": "SUNPHARMA.NS",
+      "side": "SHORT",
+      "pct_change": -2.83,
+      "price": 2143.8,
+      "prev_close": 2206.2
     },
     {
-      "symbol": "TRENT.NS",
-      "side": "LONG",
-      "pct_change": 2.33,
-      "price": 3340.2,
-      "prev_close": 3264.0
+      "symbol": "TMPV.NS",
+      "side": "SHORT",
+      "pct_change": -2.65,
+      "price": 242.85,
+      "prev_close": 249.45
     },
     {
-      "symbol": "DMART.NS",
-      "side": "LONG",
-      "pct_change": 2.28,
-      "price": 3487.4,
-      "prev_close": 3409.5
+      "symbol": "BANKBARODA.NS",
+      "side": "SHORT",
+      "pct_change": -2.42,
+      "price": 286.75,
+      "prev_close": 293.85
     },
     {
       "symbol": "BAJFINANCE.NS",
-      "side": "LONG",
-      "pct_change": 2.06,
-      "price": 1112.8,
-      "prev_close": 1090.3
-    },
-    {
-      "symbol": "INDIGO.NS",
-      "side": "LONG",
-      "pct_change": 1.92,
-      "price": 5401.5,
-      "prev_close": 5300.0
-    },
-    {
-      "symbol": "UNIONBANK.NS",
-      "side": "LONG",
-      "pct_change": 1.81,
-      "price": 199.57,
-      "prev_close": 196.03
-    },
-    {
-      "symbol": "ADANIPORTS.NS",
-      "side": "LONG",
-      "pct_change": 1.8,
-      "price": 1852.8,
-      "prev_close": 1820.0
-    },
-    {
-      "symbol": "AMBUJACEM.NS",
-      "side": "LONG",
-      "pct_change": 1.73,
-      "price": 332.75,
-      "prev_close": 327.1
-    },
-    {
-      "symbol": "LTM.NS",
-      "side": "LONG",
-      "pct_change": 1.68,
-      "price": 4134.7,
-      "prev_close": 4066.2
+      "side": "SHORT",
+      "pct_change": -2.19,
+      "price": 1091.0,
+      "prev_close": 1115.4
     }
   ]
 }
