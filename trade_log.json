@@ -1,21 +1,5 @@
 {
-  "open": {
-    "SUNPHARMA.NS": {
-      "symbol": "SUNPHARMA.NS",
-      "direction": "SHORT",
-      "pattern": "Pullback Breakout",
-      "entry": 2125.6,
-      "initial_sl": 2138.96895,
-      "sl": 2138.96895,
-      "target": 2098.8621,
-      "risk": 13.36895000000004,
-      "qty": 91,
-      "position_value": 193429.6,
-      "trail_stage": "none",
-      "entry_time": "2026-12-31 11:05:00+05:30",
-      "last_checked": "2026-12-31 12:55:00+05:30"
-    }
-  },
+  "open": {},
   "closed": [
     {
       "symbol": "BANKBARODA.NS",
@@ -1088,9 +1072,30 @@
       "pnl_pct": -1.41,
       "pnl_rupees": -1244.77,
       "capital_after": 61126.61
+    },
+    {
+      "symbol": "SUNPHARMA.NS",
+      "direction": "SHORT",
+      "pattern": "Pullback Breakout",
+      "entry": 2125.6,
+      "initial_sl": 2138.96895,
+      "sl": 2138.96895,
+      "target": 2098.8621,
+      "risk": 13.36895000000004,
+      "qty": 91,
+      "position_value": 193429.6,
+      "trail_stage": "none",
+      "entry_time": "2026-12-31 11:05:00+05:30",
+      "last_checked": "2026-12-31 12:55:00+05:30",
+      "exit_price": 2138.97,
+      "exit_time": "2026-12-31 13:00:00+05:30",
+      "outcome": "SL",
+      "pnl_pct": -0.63,
+      "pnl_rupees": -1216.57,
+      "capital_after": 59910.04
     }
   ],
-  "capital": 61126.61,
+  "capital": 59910.04,
   "deposits_total": 4000,
   "last_deposit_month": "2026-12"
 }
