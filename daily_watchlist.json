@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-31",
-  "selected_at": "2026-12-31 10:00:21",
+  "date": "2027-01-01",
+  "selected_at": "2027-01-01 10:00:21",
   "universe_source": "official NSE list (100 stocks)",
   "data_source": "Upstox",
   "instrument_keys": {
-    "ULTRACEMCO.NS": "NSE_EQ|INE481G01011",
-    "SUNPHARMA.NS": "NSE_EQ|INE044A01036",
-    "TMPV.NS": "NSE_EQ|INE155A01022",
-    "BANKBARODA.NS": "NSE_EQ|INE028A01039",
-    "BAJFINANCE.NS": "NSE_EQ|INE296A01032"
+    "IOC.NS": "NSE_EQ|INE242A01010",
+    "VEDL.NS": "NSE_EQ|INE205A01025",
+    "SBILIFE.NS": "NSE_EQ|INE123W01016",
+    "BPCL.NS": "NSE_EQ|INE029A01011",
+    "BOSCHLTD.NS": "NSE_EQ|INE323A01034"
   },
   "stocks_with_data": 100,
-  "green": 45,
-  "red": 55,
-  "green_pct": 45.0,
+  "green": 26,
+  "red": 74,
+  "green_pct": 26.0,
   "nature": "BEARISH",
   "stocks": [
     {
-      "symbol": "ULTRACEMCO.NS",
+      "symbol": "IOC.NS",
       "side": "SHORT",
-      "pct_change": -3.79,
-      "price": 11540.0,
-      "prev_close": 11995.0
+      "pct_change": -2.15,
+      "price": 144.14,
+      "prev_close": 147.3
     },
     {
-      "symbol": "SUNPHARMA.NS",
+      "symbol": "VEDL.NS",
       "side": "SHORT",
-      "pct_change": -2.83,
-      "price": 2143.8,
-      "prev_close": 2206.2
+      "pct_change": -1.91,
+      "price": 224.63,
+      "prev_close": 229.0
     },
     {
-      "symbol": "TMPV.NS",
+      "symbol": "SBILIFE.NS",
       "side": "SHORT",
-      "pct_change": -2.65,
-      "price": 242.85,
-      "prev_close": 249.45
+      "pct_change": -1.74,
+      "price": 1695.0,
+      "prev_close": 1725.0
     },
     {
-      "symbol": "BANKBARODA.NS",
+      "symbol": "BPCL.NS",
       "side": "SHORT",
-      "pct_change": -2.42,
-      "price": 286.75,
-      "prev_close": 293.85
+      "pct_change": -1.51,
+      "price": 290.55,
+      "prev_close": 295.0
     },
     {
-      "symbol": "BAJFINANCE.NS",
+      "symbol": "BOSCHLTD.NS",
       "side": "SHORT",
-      "pct_change": -2.19,
-      "price": 1091.0,
-      "prev_close": 1115.4
+      "pct_change": -1.47,
+      "price": 2813.1,
+      "prev_close": 2855.0
     }
   ]
 }
